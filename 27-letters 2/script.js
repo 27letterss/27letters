@@ -2,7 +2,7 @@
 const SETTINGS = {
   devDate: "",        // testing only, e.g. "2027-01-10". MUST be "" before you share.
   catchUp: true,      // true = a missed day stays available
-  greeting: "Dear ...", closing: "With love, ...", signature: ""
+  greeting: "Dearest mamma,", closing: "With all the love, Inaya and Nuha", signature: ""
 };
 const CAFE = {
   name: "The Little Bloom Café",
@@ -14,62 +14,173 @@ const CAFE = {
 /* Any day may also have: greeting, closing, signature, message, photo ("assets/x.jpg"), notes.
    Use \n for a new line. In "choice", answer is the position of the right option (0 = first). */
 const DAYS = [
-{day:0, letterTitle:"Your first letter", letterBody:`WRITE YOUR LETTER HERE
+{day:0, greeting:" ", closing:" ", letterTitle:"Your first letter", letterBody:`To the most special person,
 
-(Explain: a little surprise each day until 27 January.)`, art:"letter"},
-{day:1, letterTitle:"A little something to start", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Home manicure and pedicure", giftDescription:"A little at-home pampering session.", art:"bottle",
+I have a little confession. Birthdays are lovely, but I think one day simply isn't enough to celebrate someone like you.
+
+So, we decided to do things a little differently this year.
+
+Welcome to 27 Letters. Twenty-seven little days, twenty-seven little surprises, and twenty-seven reasons to remind you just how loved you are.
+
+Some days might bring something you've been wanting, others might bring a little treat, and a few might simply make you smile. There are riddles to solve, letters to open and surprises waiting around every corner. No peeking ahead, though. Good things come to those who wait!
+
+I know it isn't anything extravagant, but we wanted to find a way to celebrate you every single day, rather than save all the love for just one.
+
+You spend so much of your time making life special for everyone else. This time, we'd like to make a little bit of it special for you.
+
+So make yourself a coffee, get comfortable, and enjoy the little things. After all, that's what the next 27 days are all about.
+
+Here's to you, and to all the little things that make you wonderful.
+
+With lots and lots of love,
+Your favourite people (obviously).`, art:"letter"},
+{day:1, letterTitle:"A little something to start", letterBody:`I have decided that a certain pair of hands and feet deserve some attention.
+
+Luckily, there's a very qualified professional in this household. Appointments are complimentary, although the technician does accept compliments.`, giftName:"Home manicure and pedicure", giftDescription:"A little at-home pampering session.", art:"bottle",
  gameType:"choice", game:{q:"I have hands but cannot clap. What am I?", options:["A clock","A glove","A mug"], answer:0, hint:"Tick, tock."}},
-{day:2, letterTitle:"Soft things", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A new pyjama set", art:"shirt",
+{day:2, letterTitle:"Soft things", letterBody:`Something tells me your wardrobe could use a little addition.
+
+And don't worry, I have decided to exercise some self-control this time. What is yours shall remain yours. Probably.`, giftName:"A new pyjama set", art:"shirt",
  gameType:"scramble", game:{q:"Something you do in pyjamas", answer:"SNUGGLE", hint:"Starts with S"}},
-{day:3, letterTitle:"Stay in bed", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Breakfast, served by the kids", giftDescription:"Your favourite breakfast. No cooking, cleaning or organising for you.", art:"cup",
+{day:3, letterTitle:"A little outing", letterBody:`Some of life's nicest moments happen when you slow down for a little while.
+
+Today, I think you'll have a particularly good reason to do just that.`, giftName:"Breakfast, served by the kids", giftDescription:"Your favourite breakfast. No cooking, cleaning or organising for you.", art:"cup",
  gameType:"memory", game:{q:"Lay the breakfast table: find the pairs", items:["cup","cake","flower","heart"]}},
-{day:4, letterTitle:"Your usual?", letterBody:`WRITE YOUR LETTER HERE`, giftName:"BOON Coffee voucher", giftDescription:"A voucher for your favourite café, BOON Coffee.", art:"cup",
+{day:4, letterTitle:"Your usual?", letterBody:`A little something for someone who knows that some days are made better by the simplest things.
+
+No need to go anywhere. Just enjoy this one.`, giftName:"BOON Coffee voucher", giftDescription:"A voucher for your favourite café, BOON Coffee.", art:"cup",
  gameType:"find", game:{q:"One heart is hiding among the cups", crowd:"cup", target:"heart"}},
-{day:5, letterTitle:"Lights down", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Family movie night", giftDescription:"You choose the film, snacks and seats. Everything is organised for you.", art:"film",
+{day:5, letterTitle:"Lights down", letterBody:`Tonight's instructions are very complicated:
+
+Find a comfortable spot.
+Make yourself unavailable.
+Enjoy absolutely no responsibilities.
+
+I think you're going to manage this one beautifully.`, giftName:"Family movie night", giftDescription:"You choose the film, snacks and seats. Everything is organised for you.", art:"film",
  choose:["Popcorn","Chips","Peanuts","Maltesers","All of the above"],
- gameType:"choice", game:{q:"Guess the film night: 🎬 🍿 🛋️ 👨‍👩‍👧", options:["A family movie night","A dentist visit","A school run"], answer:0, hint:"Get comfy."}},
-{day:6, letterTitle:"Pages of us", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A homemade scrapbook", giftDescription:"Photographs, memories and little personal notes.", art:"book",
+ gameType:"choice", game:{q:"Popcorn, a sofa and the whole family. What is it?", options:["A family movie night","A dentist visit","A school run"], answer:0, hint:"Get comfy."}},
+{day:6, letterTitle:"Pages of us", letterBody:`Our camera rolls are full of little moments that we probably don't appreciate enough at the time.
+
+Some deserve a second look, some deserve a laugh, and some deserve to be kept forever.
+
+Today, we're doing a little collecting.`, giftName:"A homemade scrapbook", giftDescription:"Photographs, memories and little personal notes.", art:"book",
  gameType:"jigsaw", game:{q:"Piece the flower together: tap two tiles to swap", art:"flower"}},
-{day:7, letterTitle:"In bloom", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Flowers", art:"flower",
+{day:7, letterTitle:"In bloom", letterBody:`A little colour, a little fragrance, and a little something to brighten an ordinary day.
+
+I have a feeling these will look rather lovely wherever you put them.`, giftName:"Flowers", art:"flower",
  gameType:"match", game:{q:"Match each pair", pairs:[["Rose","Thorns"],["Sunflower","Seeds"],["Lavender","Calm"],["Jasmine","Evenings"]]}},
-{day:8, letterTitle:"In their own words", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Letters from the family", giftDescription:"Handwritten letters from different family members.", art:"letter",
+{day:8, letterTitle:"In their own words", letterBody:`There are some things we think about you that we probably don't say nearly enough.
+
+Today, we've decided to put a few of those thoughts somewhere you can keep them.
+
+Take your time with this one.`, giftName:"Letters from the family", giftDescription:"Handwritten letters from different family members.", art:"letter",
  gameType:"scramble", game:{q:"Put the message in order", answer:"YOU ARE SO VERY LOVED", hint:"It begins with YOU"}},
-{day:9, letterTitle:"Round two", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A new pyjama set", art:"shirt",
+{day:9, letterTitle:"Round two", letterBody:`Well, apparently one little addition wasn't quite enough.
+
+We believe in having options. We also believe in being exceptionally comfortable.
+
+A very important combination, really.`, giftName:"A new pyjama set", art:"shirt",
  gameType:"memory", game:{q:"Bedtime pairs", items:["shirt","candle","book","heart"]}},
-{day:10, letterTitle:"Now open: your café", letterBody:`WRITE YOUR LETTER HERE`, giftName:"The homemade café", giftDescription:"Your order, made at home.", art:"cup", gameType:"menu"},
-{day:11, letterTitle:"On your wrist", letterBody:`WRITE YOUR LETTER HERE`, giftName:"An Apple Watch strap", art:"watch",
- gameType:"choice", game:{q:"What comes next? ☕ 🌸 ☕ 🌸 ☕ …", options:["☕","🌸","🎂"], answer:1, hint:"They take turns."}},
-{day:12, letterTitle:"Dinner is served", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A proper dinner at home", giftDescription:"A decorated table, prepared and served by the family.\n\nThe menu\nChicken tagine\nLentil soup\nFatteh salad", art:"plate",
+{day:10, letterTitle:"Now open: your café", letterBody:`A little change of scenery today.
+
+Well, not quite. We've decided that a certain establishment should open its doors, and that its most important customer should have complete control of the menu.
+
+Your table is ready.`, giftName:"The homemade café", giftDescription:"Your order, made at home.", art:"cup", gameType:"menu"},
+{day:11, letterTitle:"On your wrist", letterBody:`Sometimes a familiar favourite deserves a little change.
+
+Nothing too dramatic. Just a small detail to make something you already love feel a little different.`, giftName:"An Apple Watch strap", art:"watch",
+ gameType:"choice", game:{q:"What comes next? Coffee, flower, coffee, flower, coffee…", options:["Coffee","Flower","Cake"], answer:1, hint:"They take turns."}},
+{day:12, letterTitle:"Dinner is served", letterBody:`Tonight, there's only one thing on your to-do list.
+
+Absolutely nothing.
+
+Well, perhaps deciding what you'd like to eat. The rest is someone else's problem today.`, giftName:"A proper dinner at home", giftDescription:"A decorated table, prepared and served by the family.\n\nThe menu\nChicken tagine\nLentil soup\nFatteh salad", art:"plate",
  gameType:"find", game:{q:"Find the missing candle among the flowers", crowd:"flower", target:"candle"}},
-{day:13, letterTitle:"A little sparkle", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Cute earrings", art:"gem",
+{day:13, letterTitle:"A little sparkle", letterBody:`A little something to catch the light.
+
+Because apparently, we haven't quite finished adding pretty things to your collection.`, giftName:"Cute earrings", art:"gem",
  gameType:"jigsaw", game:{q:"Rebuild the gem", art:"gem"}},
-{day:14, letterTitle:"Untangled", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A necklace organiser", art:"gem",
+{day:14, letterTitle:"Untangled", letterBody:`Some things deserve their own special place.
+
+A little less searching, a little more finding, and hopefully a little more peace for the things that tend to get themselves into a tangle.`, giftName:"A necklace organiser", art:"gem",
  gameType:"match", game:{q:"What goes where?", pairs:[["Necklace","Neck"],["Ring","Finger"],["Watch","Wrist"],["Earring","Ear"]]}},
-{day:15, letterTitle:"After school", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Namelaka cake shop", giftDescription:"A visit to Namelaka after the children's school day.", art:"cake",
+{day:15, letterTitle:"After school", letterBody:`We have a little detour planned.
+
+Nothing that requires much effort, just a change of scenery and a rather lovely way to spend the afternoon.
+
+I think you'll approve.`, giftName:"Namelaka cake shop", giftDescription:"A visit to Namelaka after the children's school day.", art:"cake",
  gameType:"choice", game:{q:"Which drink is espresso with steamed milk and little foam?", options:["Flat white","Americano","Cold brew"], answer:0, hint:"It isn't round."}},
-{day:16, letterTitle:"Everything in its place", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A fully organised jewellery cabinet", giftDescription:"The children organise it for you.", art:"gem",
+{day:16, letterTitle:"Everything in its place", letterBody:`I know I've been saying I'll organise your cupboard for approximately a thousand years.
+
+Well. Today is the day.
+
+We have finally decided to turn words into action. Please take a moment to appreciate this historic occasion.`, giftName:"A fully organised jewellery cabinet", giftDescription:"The children organise it for you.", art:"gem",
  gameType:"scramble", game:{q:"How your cabinet will look", answer:"SPARKLING", hint:"It catches the light"}},
-{day:17, letterTitle:"Something sweet", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A little sweet something", giftDescription:"A box of your favourite chocolates, sweets and treats.", art:"heart",
+{day:17, letterTitle:"Something sweet", letterBody:`I know you're not usually one to reach for the sugary things.
+
+But I think there are occasions when a little exception is entirely justified.
+
+Today, we're going to make it count.`, giftName:"A little sweet something", giftDescription:"A box of your favourite chocolates, sweets and treats.", art:"heart",
  gameType:"memory", game:{q:"Sweet pairs", items:["cake","heart","cup","gem","flower"]}},
-{day:18, letterTitle:"Something for you", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Something for her", giftDescription:"A beautiful journal, notebook or stationery set.", art:"book",
+{day:18, letterTitle:"Something for you", letterBody:`For the thoughts, plans, lists and little ideas that are always somewhere in your head.
+
+A fresh page, a little space, and somewhere for all those things to go.`, giftName:"Something for her", giftDescription:"A beautiful journal, notebook or stationery set.", art:"book",
  gameType:"choice", game:{q:"The more you take, the more you leave behind. What are they?", options:["Footsteps","Biscuits","Photos"], answer:0, hint:"Think of walking."}},
-{day:19, letterTitle:"A finishing touch", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A little accessory", giftDescription:"A pretty scarf, hair accessory or another small everyday piece.", art:"bow",
+{day:19, letterTitle:"A finishing touch", letterBody:`Some things don't need a special occasion.
+
+Sometimes, it's the smallest additions that make an ordinary day a little lovelier.
+
+Here's one of those.`, giftName:"A little accessory", giftDescription:"A pretty scarf, hair accessory or another small everyday piece.", art:"bow",
  gameType:"find", game:{q:"Spot the one that is different", crowd:"heart", target:"bow"}},
-{day:20, letterTitle:"A little atmosphere", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A scented candle or home fragrance", art:"candle",
+{day:20, letterTitle:"A little atmosphere", letterBody:`There's something lovely about the little details that make a house feel like home.
+
+A familiar room, a quiet moment, and something that makes the atmosphere just a little nicer.
+
+Enjoy this one.`, giftName:"A scented candle or home fragrance", art:"candle",
  gameType:"match", game:{q:"Match the scent to its source", pairs:[["Vanilla","Pod"],["Coffee","Bean"],["Rose","Petal"],["Cinnamon","Bark"]]}},
-{day:21, letterTitle:"Remember this?", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A favourite memory", giftDescription:"A framed photograph of a very special family memory.", art:"frame",
+{day:21, letterTitle:"Remember this?", letterBody:`Some moments deserve more than a passing glance.
+
+Today, we're bringing one back. A little reminder that the best memories are often the ones we make together.
+
+I wonder if you remember this one.`, giftName:"A favourite memory", giftDescription:"A framed photograph of a very special family memory.", art:"frame",
  gameType:"jigsaw", game:{q:"Put the picture back together", art:"frame"}},
-{day:22, letterTitle:"Tea time", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Tea in the garden", art:"cup",
- gameType:"choice", game:{q:"Where are we going? 🫖 🌿 🌞", options:["Tea in the garden","A swim","The cinema"], answer:0, hint:"Bring a cup."}},
-{day:23, letterTitle:"Get cosy", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A cosy blanket", art:"blanket",
+{day:22, letterTitle:"Tea time", letterBody:`For a slower afternoon, a little pause, and a moment with nowhere else to be.
+
+Sometimes happiness really is as simple as a warm cup and a little time to yourself.`, giftName:"Tea in the garden", art:"cup",
+ gameType:"choice", game:{q:"A teapot, green leaves and sunshine. Where are we going?", options:["Tea in the garden","A swim","The cinema"], answer:0, hint:"Bring a cup."}},
+{day:23, letterTitle:"Get cosy", letterBody:`Today's instructions are very straightforward.
+
+Find a comfortable spot, settle in, and make yourself at home.
+
+I think you'll find this assignment particularly manageable.`, giftName:"A cosy blanket", art:"blanket",
  gameType:"scramble", game:{q:"What you wrap yourself in", answer:"BLANKET", hint:"Starts with B"}},
-{day:24, letterTitle:"A study break", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A little treat", giftDescription:"A small coffee or dessert treat.", art:"cake",
+{day:24, letterTitle:"A study break", letterBody:`A little pause in the middle of everything.
+
+No grand plans, no long to-do lists. Just a small reminder that even the busiest days deserve a little something nice.`, giftName:"A little treat", giftDescription:"A small coffee or dessert treat.", art:"cake",
  gameType:"memory", game:{q:"A quick little break", items:["cup","cake","heart"]}},
-{day:25, letterTitle:"A little luxury", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A little luxury", giftDescription:"A perfume, body mist or favourite beauty product.", art:"bottle",
+{day:25, letterTitle:"A little luxury", letterBody:`Some things are simply lovely to have.
+
+A little indulgence, a familiar favourite, or something that makes an ordinary day feel a little more special.
+
+I think you'll like this one.`, giftName:"A little luxury", giftDescription:"A perfume, body mist or favourite beauty product.", art:"bottle",
  gameType:"find", game:{q:"Find the little bottle", crowd:"flower", target:"bottle"}},
-{day:26, letterTitle:"The eve of 27", letterBody:`WRITE YOUR LETTER HERE`, giftName:"Something for tomorrow", giftDescription:"A special birthday-eve present to wear.", art:"shirt", countdown:true,
+{day:26, letterTitle:"The eve of 27", letterBody:`One more sleep!
+
+We've made it through twenty-six little surprises, and tomorrow is the day we've been counting down to.
+
+For now, enjoy this little something. There's still one more envelope waiting.
+
+And I have a feeling it's going to be a good one.`, giftName:"Something for tomorrow", giftDescription:"A special birthday-eve present to wear.", art:"shirt", countdown:true,
  gameType:"choice", game:{q:"I go up but never come down. What am I?", options:["Your age","A balloon","The sun"], answer:0, hint:"Tomorrow it changes."}},
-{day:27, letterTitle:"Happy birthday", letterBody:`WRITE YOUR LETTER HERE`, giftName:"A trip to your favourite coffeehouse", art:"cup",
+{day:27, letterTitle:"Happy birthday", letterBody:`Twenty-seven days, twenty-seven letters, and one very special person at the centre of it all.
+
+Today, no puzzles, no waiting, no guessing. Just a little adventure with someone who loves you very much.
+
+Happy birthday, Mum.
+
+We hope this year brings you as much happiness as you bring to everyone around you.
+
+Now, shall we go get some coffee?`, giftName:"A trip to your favourite coffeehouse", art:"cup",
  gameType:"jigsaw", game:{q:"One last puzzle: your birthday cake", art:"cake"}}
 ];
 /* ========== END OF EDITABLE CONTENT ========== */
@@ -90,8 +201,8 @@ function confetti(){for(let i=0;i<40;i++){const b=document.createElement("i");b.
 
 let tab="Letters",seen=today();
 const TABS={Letters:"letter","Little moments":"heart","The journal":"book",About:"cup"};
-function countdown(){const ms=new Date(2027,0,27)-now();if(ms<=0)return"<h2>Happy 27th birthday!</h2>";
-return`<div class="count">${[[ms/864e5,"days"],[ms/36e5%24,"hours"],[ms/6e4%60,"minutes"]].map(([v,l])=>`<div>${v|0}<small>${l}</small></div>`).join("")}</div>`}
+function countdown(){const ms=new Date(2027,0,27)-new Date();if(ms<=0)return"<h2>Happy 43rd birthday!</h2>";
+return`<div class="count">${[[ms/864e5,"days"],[ms/36e5%24,"hours"],[ms/6e4%60,"minutes"],[ms/1e3%60,"seconds"]].map(([v,l])=>`<div>${v|0}<small>${l}</small></div>`).join("")}</div>`}
 function render(){
  $("#nav").innerHTML=Object.entries(TABS).map(([t,i])=>`<button class="${t===tab?"on":""}" data-t="${t}">${ic(i)}${t}</button>`).join("");
  $("#nav").querySelectorAll("button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render();scrollTo(0,0)});
@@ -166,6 +277,6 @@ function reveal(d){
  const t=setInterval(()=>{const e=$("#c");if(!e)return clearInterval(t);if(--c)e.textContent=c;else{clearInterval(t);show()}},1000);
 }
 function tick(){if(today()!==seen){seen=today();if($("#stage").hidden)render()}const c=$("#count");if(c)c.innerHTML=countdown()}
-setInterval(tick,20000);document.addEventListener("visibilitychange",tick);
+setInterval(tick,1000);document.addEventListener("visibilitychange",tick);
 render();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("service-worker.js");
