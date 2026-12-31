@@ -6,34 +6,44 @@ const SETTINGS = {
 };
 const CAFE = {
   name: "The Little Bloom Café",
-  Drinks: ["Flat white", "Latte", "Cappuccino", "Hot chocolate", "Mint tea"],
-  Milk: ["Full fat", "Oat", "Almond", "No milk"],
-  "On the side": ["Croissant", "Date cake", "Cheesecake", "Fruit bowl"],
-  Extras: ["Extra shot", "Vanilla", "Cinnamon", "Nothing extra"]
+  Drinks: ["Iced Coffee", "Latte", "Hot chocolate", "Mint tea", "Chai"],
+  Milk: ["Full fat", "Lactose-free", "No milk"],
+  Flavor: ["Cinammon (lol)", "Brown Butter", "Vanilla", "Just simple"],
+  "On the side": ["Croissant", "Cookies", "Cheesecake", "Fruit bowl"],
 };
 /* Any day may also have: greeting, closing, signature, message, photo ("assets/x.jpg"), notes.
    Use \n for a new line. In "choice", answer is the position of the right option (0 = first). */
 const DAYS = [
-{day:0, greeting:" ", closing:" ", letterTitle:"Your first letter", letterBody:`To the most special person,
+{day:0, greeting:" ", closing:" ", letterTitle:"Your first letter", letterBody:`Dearest Mamma,
 
-I have a little confession. Birthdays are lovely, but I think one day simply isn't enough to celebrate someone like you.
+Every New Year's, I don't think of resolutions or make promises to myself (that I wouldn't keep either way, let's be honest).
 
-So, we decided to do things a little differently this year.
+Instead, everything in my to-do list clears for one thing. In 27 days, it will be the birthday of none other than my favorite person in the world.
 
-Welcome to 27 Letters. Twenty-seven little days, twenty-seven little surprises, and twenty-seven reasons to remind you just how loved you are.
+Every year, I try to think of something special to do, to show you just how much you are loved and cherished. On the 16th of December, I had the mad
 
-Some days might bring something you've been wanting, others might bring a little treat, and a few might simply make you smile. There are riddles to solve, letters to open and surprises waiting around every corner. No peeking ahead, though. Good things come to those who wait!
+idea to do 43 presents for 43 years. However, I quickly realized something i had overlooked - I didn't have enough days for that (I am not in any way calling you old, don't come at me)
 
-I know it isn't anything extravagant, but we wanted to find a way to celebrate you every single day, rather than save all the love for just one.
+Instead, I thought - soon it's 2027. Your bithday? 27th January. The symmetry was just too perfect to overlook; I decided... 27 gifts for 27 days!
 
-You spend so much of your time making life special for everyone else. This time, we'd like to make a little bit of it special for you.
+Because for an incredible person like you, one day to celebrate you is simply not enough. We want to make you feel special like you do for us, and show you just how much you mean to us.
 
-So make yourself a coffee, get comfortable, and enjoy the little things. After all, that's what the next 27 days are all about.
+So for the next 27 days, everything is about you. Things you might have needed, things you love or little thoughtful (and free - 27 gifts is quite a bit for 12 and 16 year olds) experiences made just for you.
 
-Here's to you, and to all the little things that make you wonderful.
+Ok. You've had enough time to talk, Inaya. My turn!          
+And, yes, I agree with whatever Inaya just said. Right. Here's how It's going to go:          
+-Every day, you get a small gift from us, from tomorrow to the 26th.          
+-You will have to work for each gift- no slacking! (you'll see what we mean by 'work'...)          
+-For each day, you will get a small note from us :)          
+-And on the 27th, we will... well, we can't tell that you yet.          
+Easy, right?          
+Now... soppy time. We know that you are the best mother on Earth, and in the Universe.          
+We both love you sooooooo much.          
+And, of course, we did help, because we are two in two million :)))))                   
+So, lot and lots and lots of love...          
+Your extraordinarily wonderful daughters.          
 
-With lots and lots of love,
-Your favourite people (obviously).`, art:"letter"},
+P.S. You are not supposed to get a gift today, not yet, but we love you too much. Check the TV table drawer!  `, art:"letter"},
 {day:1, letterTitle:"A little something to start", letterBody:`I have decided that a certain pair of hands and feet deserve some attention.
 
 Luckily, there's a very qualified professional in this household. Appointments are complimentary, although the technician does accept compliments.`, giftName:"Home manicure and pedicure", giftDescription:"A little at-home pampering session.", art:"bottle",
