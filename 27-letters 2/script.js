@@ -44,13 +44,13 @@ So, lot and lots and lots of love...          
 Your extraordinarily wonderful daughters.          
 
 P.S. You are not supposed to get a gift today, not yet, but we love you too much. Check the TV table drawer!  `, art:"letter"},
-{day:1, letterTitle:"A little something to start", letterBody:`I have decided that a certain pair of hands and feet deserve some attention.
+{day:1, letterTitle:"A little something to start", letterBody:`Lucky you! The most skilled nail technician in Dubai has decided to offer you an exclusive appointment to give your hands and feet some attention.
 
-Luckily, there's a very qualified professional in this household. Appointments are complimentary, although the technician does accept compliments.`, giftName:"Home manicure and pedicure", giftDescription:"A little at-home pampering session.", art:"bottle",
+Don't worry, I will try my best not to rip your skin apart like I did mine (hopefully, I've learnt from my mistakes).`, giftName:"Home manicure and pedicure", giftDescription:"A little at-home pampering session.", art:"bottle",
  gameType:"choice", game:{q:"I have hands but cannot clap. What am I?", options:["A clock","A glove","A mug"], answer:0, hint:"Tick, tock."}},
-{day:2, letterTitle:"Soft things", letterBody:`Something tells me your wardrobe could use a little addition.
+{day:2, letterTitle:"Soft things", letterBody:`It has been equal parts sad and hilarious to watch you hunt for the perfect cozy treat for yourself.
 
-And don't worry, I have decided to exercise some self-control this time. What is yours shall remain yours. Probably.`, giftName:"A new pyjama set", art:"shirt",
+However, while stealing what's yours will never be not satisfying, I promise that these ones are just for you. Enjoy! `, giftName:"A new pyjama set", art:"shirt",
  gameType:"scramble", game:{q:"Something you do in pyjamas", answer:"SNUGGLE", hint:"Starts with S"}},
 {day:3, letterTitle:"A little outing", letterBody:`Some of life's nicest moments happen when you slow down for a little while.
 
