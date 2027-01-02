@@ -6,10 +6,10 @@ const SETTINGS = {
 };
 const CAFE = {
   name: "The Little Bloom Café",
-  Drinks: ["Iced Coffee", "Latte", "Hot chocolate", "Mint tea", "Chai"],
-  Milk: ["Full fat", "Lactose-free", "No milk"],
-  Flavor: ["Cinammon (lol)", "Brown Butter", "Vanilla", "Just simple"],
-  "On the side": ["Croissant", "Cookies", "Cheesecake", "Fruit bowl"],
+  Drinks: ["Flat white", "Latte", "Cappuccino", "Hot chocolate", "Mint tea"],
+  Milk: ["Full fat", "Oat", "Almond", "No milk"],
+  "On the side": ["Croissant", "Date cake", "Cheesecake", "Fruit bowl"],
+  Extras: ["Extra shot", "Vanilla", "Cinnamon", "Nothing extra"]
 };
 /* Any day may also have: greeting, closing, signature, message, photo ("assets/x.jpg"), notes.
    Use \n for a new line. In "choice", answer is the position of the right option (0 = first). */
@@ -43,53 +43,79 @@ And, of course, we did help, because we are two in two million :)))))     �
 So, lot and lots and lots of love...          
 Your extraordinarily wonderful daughters.          
 
-P.S. You are not supposed to get a gift today, not yet, but we love you too much. Check the TV table drawer!  `, art:"letter"},
-{day:1, letterTitle:"A little something to start", letterBody:`Lucky you! The most skilled nail technician in Dubai has decided to offer you an exclusive appointment to give your hands and feet some attention.
+P.S. You are not supposed to get a gift today, not yet, but we love you too much. Check the TV table drawer!Dearest Mamma,
 
-Don't worry, I will try my best not to rip your skin apart like I did mine (hopefully, I've learnt from my mistakes).`, giftName:"Home manicure and pedicure", giftDescription:"A little at-home pampering session.", art:"bottle",
+Every New Year's, I don't think of resolutions or make promises to myself (that I wouldn't keep either way, let's be honest).
+
+Instead, everything in my to-do list clears for one thing. In 27 days, it will be the birthday of none other than my favorite person in the world.
+
+Every year, I try to think of something special to do, to show you just how much you are loved and cherished. On the 16th of December, I had the mad
+
+idea to do 43 presents for 43 years. However, I quickly realized something i had overlooked - I didn't have enough days for that (I am not in any way calling you old, don't come at me)
+
+Instead, I thought - soon it's 2027. Your bithday? 27th January. The symmetry was just too perfect to overlook; I decided... 27 gifts for 27 days!
+
+Because for an incredible person like you, one day to celebrate you is simply not enough. We want to make you feel special like you do for us, and show you just how much you mean to us.
+
+So for the next 27 days, everything is about you. Things you might have needed, things you love or little thoughtful (and free - 27 gifts is quite a bit for 12 and 16 year olds) experiences made just for you.
+
+Ok. You've had enough time to talk, Inaya. My turn!          
+And, yes, I agree with whatever Inaya just said. Right. Here's how It's going to go:          
+-Every day, you get a small gift from us, from tomorrow to the 26th.          
+-You will have to work for each gift- no slacking! (you'll see what we mean by 'work'...)          
+-For each day, you will get a small note from us :)          
+-And on the 27th, we will... well, we can't tell that you yet.          
+Easy, right?          
+Now... soppy time. We know that you are the best mother on Earth, and in the Universe.          
+We both love you sooooooo much.          
+And, of course, we did help, because we are two in two million :)))))                   
+So, lot and lots and lots of love...          
+Your extraordinarily wonderful daughters.          
+
+P.S. You are not supposed to get a gift today, not yet, but we love you too much. Check the TV table drawer!
+`, art:"letter"},
+
+{day:1, letterTitle:"A little something to start", letterBody:`I have decided that a certain pair of hands and feet deserve some attention.
+
+Luckily, there's a very qualified professional in this household. Appointments are complimentary, although the technician does accept compliments.`, giftName:"Home manicure and pedicure", giftDescription:"A little at-home pampering session.", art:"bottle",
  gameType:"choice", game:{q:"I have hands but cannot clap. What am I?", options:["A clock","A glove","A mug"], answer:0, hint:"Tick, tock."}},
+
 {day:2, letterTitle:"Soft things", letterBody:`It has been equal parts sad and hilarious to watch you hunt for the perfect cozy treat for yourself.
 
-However, while stealing what's yours will never be not satisfying, I promise that these ones are just for you. Enjoy! `, giftName:"A new pyjama set", art:"shirt",
+However, while stealing what's yours will never be not satisfying, I promise that these ones are just for you. Enjoy!`, giftName:"A new pyjama set", art:"shirt",
  gameType:"scramble", game:{q:"Something you do in pyjamas", answer:"SNUGGLE", hint:"Starts with S"}},
-{day:3, letterTitle:"A little outing", letterBody:`Some of life's nicest moments happen when you slow down for a little while.
 
-Today, I think you'll have a particularly good reason to do just that.`, giftName:"Breakfast, served by the kids", giftDescription:"Your favourite breakfast. No cooking, cleaning or organising for you.", art:"cup",
+{day:3, letterTitle:"Chef Inaya at work", letterBody:`
+`, giftName:"Breakfast, served by the kids", giftDescription:"A fun little breakfast, served with the incredible view of our TT table. No cooking, cleaning or organising for you.", art:"cup",
  gameType:"memory", game:{q:"Lay the breakfast table: find the pairs", items:["cup","cake","flower","heart"]}},
-{day:4, letterTitle:"Your usual?", letterBody:`A little something for someone who knows that some days are made better by the simplest things.
 
-No need to go anywhere. Just enjoy this one.`, giftName:"BOON Coffee voucher", giftDescription:"A voucher for your favourite café, BOON Coffee.", art:"cup",
+{day:4, letterTitle:"Regular milk with that?", letterBody:`We have walked past this a million times since it first opened, and every single time, we have said "it's always so full, we should try it someday!" (We have been saying that for three years.)
+
+Well, today is finally the day!`, giftName:"BOON Coffee voucher", giftDescription:"Drop everything. We're heading to BOON Coffee!", art:"cup",
  gameType:"find", game:{q:"One heart is hiding among the cups", crowd:"cup", target:"heart"}},
-{day:5, letterTitle:"Lights down", letterBody:`Tonight's instructions are very complicated:
 
-Find a comfortable spot.
-Make yourself unavailable.
-Enjoy absolutely no responsibilities.
+{day:5, letterTitle:"A glamorous surprise", letterBody:`I am fully aware that this is not the cutesy present you are expecting, but we got you something you are much in need of.
 
-I think you're going to manage this one beautifully.`, giftName:"Family movie night", giftDescription:"You choose the film, snacks and seats. Everything is organised for you.", art:"film",
- choose:["Popcorn","Chips","Peanuts","Maltesers","All of the above"],
+This is not a metaphor or symbol, we promise.`, giftName:"A bathroom trash can", art:"bin",
+ gameType:"scramble", game:{q:"What a room is once everything is put away", answer:"TIDY", hint:"It starts with T"}},
+
+{day:6, letterTitle:"Lights down", letterBody:`We know your beloved gollum is gone, but hopefully you can still enjoy these options. Press a couple things, and snuggle right in!
+
+`, giftName:"Family movie night", giftDescription:"You choose the film and snacks. We'll take care of the rest.", art:"film",
+ choose:["Popcorn","Chips","Peanuts","Maltesers","Cookies", "All of the above"],
+ choose:["Swapped", "Wallace & Gromit: Vengeance Most Fowl", "Leo", "Back in Action"],
  gameType:"choice", game:{q:"Popcorn, a sofa and the whole family. What is it?", options:["A family movie night","A dentist visit","A school run"], answer:0, hint:"Get comfy."}},
-{day:6, letterTitle:"Pages of us", letterBody:`Our camera rolls are full of little moments that we probably don't appreciate enough at the time.
+{day:6, letterTitle:"Pages of us", letterBody:`Courtesy of Nuha, today you will be taking a trip down memory lane with us and our happiest moments. A little gift to remind you of your joy whenever you need it.
 
-Some deserve a second look, some deserve a laugh, and some deserve to be kept forever.
-
-Today, we're doing a little collecting.`, giftName:"A homemade scrapbook", giftDescription:"Photographs, memories and little personal notes.", art:"book",
+`, giftName:"A homemade scrapbook", giftDescription:"Photographs, memories and little personal notes.", art:"book",
  gameType:"jigsaw", game:{q:"Piece the flower together: tap two tiles to swap", art:"flower"}},
-{day:7, letterTitle:"In bloom", letterBody:`A little colour, a little fragrance, and a little something to brighten an ordinary day.
-
-I have a feeling these will look rather lovely wherever you put them.`, giftName:"Flowers", art:"flower",
+{day:7, letterTitle:"In bloom", letterBody:`Your vase on the table was looking a little sad, so we wanted to brighten it up a little! Hopefully these will bring you joy whenevr you look at them.`, giftName:"Flowers", art:"flower",
  gameType:"match", game:{q:"Match each pair", pairs:[["Rose","Thorns"],["Sunflower","Seeds"],["Lavender","Calm"],["Jasmine","Evenings"]]}},
-{day:8, letterTitle:"In their own words", letterBody:`There are some things we think about you that we probably don't say nearly enough.
+{day:8, letterTitle:"In their own words", letterBody:`Sometimes, it seems that you forget just how much you are loved and appreciated, by not just us, but everyone special to you. Well, we wanted to remind you.
 
-Today, we've decided to put a few of those thoughts somewhere you can keep them.
-
-Take your time with this one.`, giftName:"Letters from the family", giftDescription:"Handwritten letters from different family members.", art:"letter",
+We all have something we are grateful to you about, so we thought we'd let you know in the most heartfelt way we could.`, giftName:"Letters from the family", giftDescription:"Handwritten letters from different family members.", art:"letter",
  gameType:"scramble", game:{q:"Put the message in order", answer:"YOU ARE SO VERY LOVED", hint:"It begins with YOU"}},
-{day:9, letterTitle:"Round two", letterBody:`Well, apparently one little addition wasn't quite enough.
-
-We believe in having options. We also believe in being exceptionally comfortable.
-
-A very important combination, really.`, giftName:"A new pyjama set", art:"shirt",
+{day:9, letterTitle:"Round two", letterBody:`We saw how much you enjoyed the first, so here we go again! I think you'll love this one. Picked especially by yours truly.`, giftName:"A new pyjama set", art:"shirt",
  gameType:"memory", game:{q:"Bedtime pairs", items:["shirt","candle","book","heart"]}},
 {day:10, letterTitle:"Now open: your café", letterBody:`A little change of scenery today.
 
